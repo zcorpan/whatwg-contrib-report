@@ -9793,7 +9793,7 @@
           "prUrl": "https://github.com/whatwg/bluetooth/pull/492"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:39Z",
+      "fetchedAt": "2026-11-16T12:43:26Z",
       "repo": "whatwg/bluetooth",
       "totalCount": 753
     },
@@ -12647,6 +12647,19 @@
           "prNumber": 286,
           "prUrl": "https://github.com/whatwg/compat/pull/286"
         },
+        "f7589f55d1c28dac88c2a62f27789e2159956958": {
+          "authorEmail": "k_dubost@apple.com",
+          "authorLogin": "karlcow",
+          "authorName": "Karl Dubost",
+          "committedDate": "2026-11-10T22:23:13Z",
+          "oid": "f7589f55d1c28dac88c2a62f27789e2159956958",
+          "prAuthorLogin": "karlcow",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-10T22:23:14Z",
+          "prNumber": 300,
+          "prUrl": "https://github.com/whatwg/compat/pull/300"
+        },
         "f7cf0a4668761af553d00460589d3185b1367417": {
           "authorEmail": "miket@mozilla.com",
           "authorLogin": "",
@@ -12713,9 +12726,9 @@
           "prUrl": "https://github.com/whatwg/compat/pull/198"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:01Z",
+      "fetchedAt": "2026-11-16T12:42:41Z",
       "repo": "whatwg/compat",
-      "totalCount": 224
+      "totalCount": 225
     },
     "whatwg/compression@main": {
       "branch": "main",
@@ -14684,7 +14697,7 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:55Z",
+      "fetchedAt": "2026-11-16T12:43:46Z",
       "repo": "whatwg/compression",
       "totalCount": 151
     },
@@ -16603,7 +16616,7 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:06Z",
+      "fetchedAt": "2026-11-16T12:42:43Z",
       "repo": "whatwg/console",
       "totalCount": 147
     },
@@ -16700,6 +16713,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "04ce032e2c17e5270f47ddd88f087cca25fee56d": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T16:11:19Z",
+          "oid": "04ce032e2c17e5270f47ddd88f087cca25fee56d",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T16:11:19Z",
+          "prNumber": 307,
+          "prUrl": "https://github.com/whatwg/cookiestore/pull/307"
         },
         "04e1e4cd3bc05ab3846be300cf6d2587ebf8b788": {
           "authorEmail": "bsittler@gmail.com",
@@ -17298,6 +17324,19 @@
           "prMergedAt": "2016-07-27T00:40:27Z",
           "prNumber": 16,
           "prUrl": "https://github.com/whatwg/cookiestore/pull/16"
+        },
+        "2759fe59f6493171156713c0c7fbd1a61e6ca86b": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-12T13:50:26Z",
+          "oid": "2759fe59f6493171156713c0c7fbd1a61e6ca86b",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T13:50:26Z",
+          "prNumber": 311,
+          "prUrl": "https://github.com/whatwg/cookiestore/pull/311"
         },
         "2776140ced2c0f2a473bd623e23d85f971b56c4f": {
           "authorEmail": "bsittler@gmail.com",
@@ -17910,6 +17949,19 @@
           "prNumber": 45,
           "prUrl": "https://github.com/whatwg/cookiestore/pull/45"
         },
+        "4a0fd5d7b7b42cd64d446a32db17a722854b94e9": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-10T09:52:18Z",
+          "oid": "4a0fd5d7b7b42cd64d446a32db17a722854b94e9",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-10T09:52:18Z",
+          "prNumber": 306,
+          "prUrl": "https://github.com/whatwg/cookiestore/pull/306"
+        },
         "4b3eec546c1020eb46ad92f7a5aa1481a615833e": {
           "authorEmail": "bsittler@gmail.com",
           "authorLogin": "bsittler",
@@ -18000,6 +18052,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "504f56b157f081b21f31c02f6aa388c4e28b797d": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T14:36:48Z",
+          "oid": "504f56b157f081b21f31c02f6aa388c4e28b797d",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T14:36:48Z",
+          "prNumber": 308,
+          "prUrl": "https://github.com/whatwg/cookiestore/pull/308"
         },
         "53dc75c6fae475dcf2f61146511bad7387841897": {
           "authorEmail": "jsbell@chromium.org",
@@ -19092,6 +19157,19 @@
           "prMergedAt": "2016-08-10T20:30:00Z",
           "prNumber": 26,
           "prUrl": "https://github.com/whatwg/cookiestore/pull/26"
+        },
+        "8b475c333cf07e60f7929d355d77c6168ba525ad": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-12T13:47:29Z",
+          "oid": "8b475c333cf07e60f7929d355d77c6168ba525ad",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T13:47:30Z",
+          "prNumber": 310,
+          "prUrl": "https://github.com/whatwg/cookiestore/pull/310"
         },
         "8bcbd92e0cdfd2a287435daf2e452304bcff76a7": {
           "authorEmail": "bsittler@gmail.com",
@@ -21004,6 +21082,19 @@
           "prNumber": 260,
           "prUrl": "https://github.com/whatwg/cookiestore/pull/260"
         },
+        "e8c301c83bfb220778878533d5249efa0b4698c2": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T13:39:19Z",
+          "oid": "e8c301c83bfb220778878533d5249efa0b4698c2",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T13:39:19Z",
+          "prNumber": 309,
+          "prUrl": "https://github.com/whatwg/cookiestore/pull/309"
+        },
         "ea0a4bff6679fae80f8c3a0421d85a8bd98c16b1": {
           "authorEmail": "rtoy@chromium.org",
           "authorLogin": "",
@@ -21486,9 +21577,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:17Z",
+      "fetchedAt": "2026-11-16T12:42:54Z",
       "repo": "whatwg/cookiestore",
-      "totalCount": 375
+      "totalCount": 381
     },
     "whatwg/dom@main": {
       "branch": "main",
@@ -22624,6 +22715,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "0a3d3ebe03b5ba7c59ced24e79e302a8ecfdabdc": {
+          "authorEmail": "lwarlow@igalia.com",
+          "authorLogin": "lukewarlow",
+          "authorName": "Luke Warlow",
+          "committedDate": "2026-11-11T16:59:06Z",
+          "oid": "0a3d3ebe03b5ba7c59ced24e79e302a8ecfdabdc",
+          "prAuthorLogin": "lukewarlow",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T16:59:07Z",
+          "prNumber": 1520,
+          "prUrl": "https://github.com/whatwg/dom/pull/1520"
+        },
         "0a40dfddf49f6cf5424c32693fed8757db4a4f8e": {
           "authorEmail": "annevk@opera.com",
           "authorLogin": "annevk",
@@ -22883,6 +22987,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "0d2073d4f16b933d808f1f8a12015f058f6a35f6": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T09:13:25Z",
+          "oid": "0d2073d4f16b933d808f1f8a12015f058f6a35f6",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T09:13:26Z",
+          "prNumber": 1527,
+          "prUrl": "https://github.com/whatwg/dom/pull/1527"
         },
         "0d20aee2ccccb9b9e2baacdca9b0ba82d398b948": {
           "authorEmail": "annevk@annevk.nl",
@@ -27655,6 +27772,19 @@
           "prNumber": 1037,
           "prUrl": "https://github.com/whatwg/dom/pull/1037"
         },
+        "3e656a58421f173518398d79be387941d457f9ee": {
+          "authorEmail": "foolip@chromium.org",
+          "authorLogin": "foolip",
+          "authorName": "Philip J\u00e4genstedt",
+          "committedDate": "2026-11-10T10:00:34Z",
+          "oid": "3e656a58421f173518398d79be387941d457f9ee",
+          "prAuthorLogin": "foolip",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-10T10:00:35Z",
+          "prNumber": 1510,
+          "prUrl": "https://github.com/whatwg/dom/pull/1510"
+        },
         "3e7a6031aa948e79afc406a18598c2441597114f": {
           "authorEmail": "ms2ger@gmail.com",
           "authorLogin": "ms2ger",
@@ -29982,6 +30112,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "561f36e12b93bcb6bc55c6846d91ad176978c081": {
+          "authorEmail": "foolip@chromium.org",
+          "authorLogin": "foolip",
+          "authorName": "Philip J\u00e4genstedt",
+          "committedDate": "2026-11-13T11:01:38Z",
+          "oid": "561f36e12b93bcb6bc55c6846d91ad176978c081",
+          "prAuthorLogin": "foolip",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-13T11:01:39Z",
+          "prNumber": 1511,
+          "prUrl": "https://github.com/whatwg/dom/pull/1511"
+        },
         "5666670a6517b870197e8ec64197957f2882f531": {
           "authorEmail": "jungkee.song@samsung.com",
           "authorLogin": "jungkees",
@@ -30891,6 +31034,19 @@
           "prMergedAt": "2016-04-19T06:55:51Z",
           "prNumber": 231,
           "prUrl": "https://github.com/whatwg/dom/pull/231"
+        },
+        "5fc66f9c53cff0388adba75f2fe6c767fa7603fb": {
+          "authorEmail": "d@domenic.me",
+          "authorLogin": "domenic",
+          "authorName": "Domenic Denicola",
+          "committedDate": "2026-11-12T08:14:09Z",
+          "oid": "5fc66f9c53cff0388adba75f2fe6c767fa7603fb",
+          "prAuthorLogin": "domenic",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T08:14:10Z",
+          "prNumber": 1525,
+          "prUrl": "https://github.com/whatwg/dom/pull/1525"
         },
         "5fc973c1d2fda9c92e43dba9c946eba389f8546c": {
           "authorEmail": "annevk@annevk.nl",
@@ -41084,6 +41240,19 @@
           "prNumber": 1324,
           "prUrl": "https://github.com/whatwg/dom/pull/1324"
         },
+        "c2df1e1d5623f49e9d91ae9e7886818b0a6c3db1": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T07:46:40Z",
+          "oid": "c2df1e1d5623f49e9d91ae9e7886818b0a6c3db1",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T07:46:41Z",
+          "prNumber": 1528,
+          "prUrl": "https://github.com/whatwg/dom/pull/1528"
+        },
         "c33a8c192ca3c22b398bec416240e40d37a98819": {
           "authorEmail": "ms2ger@gmail.com",
           "authorLogin": "ms2ger",
@@ -44568,6 +44737,19 @@
           "prNumber": 751,
           "prUrl": "https://github.com/whatwg/dom/pull/751"
         },
+        "e4f4f4f0ace83fe6c52ab68e047351ce7f2dcd69": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-15T07:39:26Z",
+          "oid": "e4f4f4f0ace83fe6c52ab68e047351ce7f2dcd69",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-15T07:39:27Z",
+          "prNumber": 1530,
+          "prUrl": "https://github.com/whatwg/dom/pull/1530"
+        },
         "e4f7faafddf5e57dd0ecfca36a0a798d82162320": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -47364,9 +47546,9 @@
           "prUrl": "https://github.com/whatwg/dom/pull/971"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:11Z",
+      "fetchedAt": "2026-11-16T12:42:48Z",
       "repo": "whatwg/dom",
-      "totalCount": 1990
+      "totalCount": 1997
     },
     "whatwg/encoding@main": {
       "branch": "main",
@@ -54028,7 +54210,7 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:14Z",
+      "fetchedAt": "2026-11-16T12:42:50Z",
       "repo": "whatwg/encoding",
       "totalCount": 512
     },
@@ -56192,6 +56374,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "2696300d95bb6ced34e47c5401dd74e1f944eca8": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T16:09:08Z",
+          "oid": "2696300d95bb6ced34e47c5401dd74e1f944eca8",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T16:09:08Z",
+          "prNumber": 1969,
+          "prUrl": "https://github.com/whatwg/fetch/pull/1969"
         },
         "26a36144541784bd9e33404335aa98e256b13350": {
           "authorEmail": "code@shaoxuan.name",
@@ -68310,9 +68505,9 @@
           "prUrl": "https://github.com/whatwg/fetch/pull/742"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:20Z",
+      "fetchedAt": "2026-11-16T12:42:59Z",
       "repo": "whatwg/fetch",
-      "totalCount": 1098
+      "totalCount": 1099
     },
     "whatwg/fs@main": {
       "branch": "main",
@@ -71191,7 +71386,7 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:51Z",
+      "fetchedAt": "2026-11-16T12:43:42Z",
       "repo": "whatwg/fs",
       "totalCount": 221
     },
@@ -73434,6 +73629,19 @@
           "prNumber": 121,
           "prUrl": "https://github.com/whatwg/fullscreen/pull/121"
         },
+        "8ddc5e5a196b463e38294d092381327d7ab48b33": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-13T10:38:52Z",
+          "oid": "8ddc5e5a196b463e38294d092381327d7ab48b33",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-13T10:38:52Z",
+          "prNumber": 265,
+          "prUrl": "https://github.com/whatwg/fullscreen/pull/265"
+        },
         "8e063a21a0ffba958c183f46210c2f8beb9e53bf": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -74748,9 +74956,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:22Z",
+      "fetchedAt": "2026-11-16T12:43:05Z",
       "repo": "whatwg/fullscreen",
-      "totalCount": 273
+      "totalCount": 274
     },
     "whatwg/hid@main": {
       "branch": "main",
@@ -75131,6 +75339,19 @@
           "prMergedAt": "2020-09-30T21:34:07Z",
           "prNumber": 30,
           "prUrl": "https://github.com/whatwg/hid/pull/30"
+        },
+        "3c85c594f30f89b3d4a35042926b3326ae4ddfab": {
+          "authorEmail": "111466895+alvinjiooo@users.noreply.github.com",
+          "authorLogin": "alvinjiooo",
+          "authorName": "Alvin Ji",
+          "committedDate": "2026-11-14T01:00:22Z",
+          "oid": "3c85c594f30f89b3d4a35042926b3326ae4ddfab",
+          "prAuthorLogin": "alvinjiooo",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T01:00:22Z",
+          "prNumber": 176,
+          "prUrl": "https://github.com/whatwg/hid/pull/176"
         },
         "3fdf47a35dcf3a074da75cf0e7b6fbd4a8e0f810": {
           "authorEmail": "mattreynolds@google.com",
@@ -76147,9 +76368,9 @@
           "prUrl": "https://github.com/whatwg/hid/pull/27"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:41Z",
+      "fetchedAt": "2026-11-16T12:43:29Z",
       "repo": "whatwg/hid",
-      "totalCount": 107
+      "totalCount": 108
     },
     "whatwg/html@main": {
       "branch": "main",
@@ -81366,6 +81587,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "0793d3d8544eee95a862e6637130a8106c3d11ca": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T13:53:06Z",
+          "oid": "0793d3d8544eee95a862e6637130a8106c3d11ca",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T13:53:06Z",
+          "prNumber": 13260,
+          "prUrl": "https://github.com/whatwg/html/pull/13260"
         },
         "07950f058b47402f7f2284376f4a47dffc7184c3": {
           "authorEmail": "ian@hixie.ch",
@@ -92495,6 +92729,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "19d5996755dcdc8832da6990198af15012ec9781": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T08:06:50Z",
+          "oid": "19d5996755dcdc8832da6990198af15012ec9781",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T08:06:50Z",
+          "prNumber": 13261,
+          "prUrl": "https://github.com/whatwg/html/pull/13261"
+        },
         "19d82fc457c9b602cbabcd0ee9ff6e5c3bc16a7f": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -101543,6 +101790,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "27d6a147576a1892abc486f90be41a5ecd112524": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T16:05:09Z",
+          "oid": "27d6a147576a1892abc486f90be41a5ecd112524",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T16:05:09Z",
+          "prNumber": 13091,
+          "prUrl": "https://github.com/whatwg/html/pull/13091"
+        },
         "27daf5156cc515b642d707c8f0ce0fbcf68f9ec0": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -104688,6 +104948,19 @@
           "prMergedAt": "2016-11-22T12:37:45Z",
           "prNumber": 2075,
           "prUrl": "https://github.com/whatwg/html/pull/2075"
+        },
+        "2c918afd8b93117a304ecac82165afb86022c22f": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T07:47:49Z",
+          "oid": "2c918afd8b93117a304ecac82165afb86022c22f",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T07:47:49Z",
+          "prNumber": 13259,
+          "prUrl": "https://github.com/whatwg/html/pull/13259"
         },
         "2c97ff8e46a86911f621ee4303d0fc18ddcb9b2b": {
           "authorEmail": "annevk@annevk.nl",
@@ -125099,6 +125372,19 @@
           "prNumber": 1984,
           "prUrl": "https://github.com/whatwg/html/pull/1984"
         },
+        "4c54fae106900a24130da614b7ad29d85c6981c6": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T16:05:55Z",
+          "oid": "4c54fae106900a24130da614b7ad29d85c6981c6",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T16:05:56Z",
+          "prNumber": 13233,
+          "prUrl": "https://github.com/whatwg/html/pull/13233"
+        },
         "4c5586afa4fc6f2feeebcd25be1dca017cb51298": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -134823,6 +135109,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "5b3ea6916b2543ecd4a7905b71c13f15972cb496": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T15:52:03Z",
+          "oid": "5b3ea6916b2543ecd4a7905b71c13f15972cb496",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T15:52:03Z",
+          "prNumber": 13225,
+          "prUrl": "https://github.com/whatwg/html/pull/13225"
+        },
         "5b40420b83dad83e5e566de9581dc51e4e4ee6cd": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -139333,6 +139632,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "61a2f78025e7ac78849c172d276f132d9f2fe8a3": {
+          "authorEmail": "noamr@users.noreply.github.com",
+          "authorLogin": "noamr",
+          "authorName": "Noam Rosenthal",
+          "committedDate": "2026-11-16T10:38:29Z",
+          "oid": "61a2f78025e7ac78849c172d276f132d9f2fe8a3",
+          "prAuthorLogin": "noamr",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-16T10:38:29Z",
+          "prNumber": 13199,
+          "prUrl": "https://github.com/whatwg/html/pull/13199"
         },
         "61ab9b223c60d5b622f09cfe0e9fd08b98c5bb0f": {
           "authorEmail": "shvaikalesh@gmail.com",
@@ -161785,6 +162097,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "83578e680d9c1a4bd63bed7f97f8b5b9954ca4ef": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T07:29:13Z",
+          "oid": "83578e680d9c1a4bd63bed7f97f8b5b9954ca4ef",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T07:29:13Z",
+          "prNumber": 13234,
+          "prUrl": "https://github.com/whatwg/html/pull/13234"
+        },
         "8359fee26b5f3487c22ef1e5fcee793dd045b52b": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -170859,6 +171184,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "91052e839c0e652f7fbc56c741f7bac43107ab0e": {
+          "authorEmail": "35911232+shannonbooth@users.noreply.github.com",
+          "authorLogin": "shannonbooth",
+          "authorName": "Shannon Booth",
+          "committedDate": "2026-11-11T21:16:07Z",
+          "oid": "91052e839c0e652f7fbc56c741f7bac43107ab0e",
+          "prAuthorLogin": "shannonbooth",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T21:16:07Z",
+          "prNumber": 12960,
+          "prUrl": "https://github.com/whatwg/html/pull/12960"
+        },
         "9105b4b2fc546013fd001bf11c5b8c1bfda6e3b1": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -175890,6 +176228,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "985d4435e195a4732ff4a060a51524060a57872e": {
+          "authorEmail": "d@domenic.me",
+          "authorLogin": "domenic",
+          "authorName": "Domenic Denicola",
+          "committedDate": "2026-11-13T13:40:15Z",
+          "oid": "985d4435e195a4732ff4a060a51524060a57872e",
+          "prAuthorLogin": "domenic",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-13T13:40:15Z",
+          "prNumber": 13186,
+          "prUrl": "https://github.com/whatwg/html/pull/13186"
+        },
         "985e0f181f230155792f3e83a6ddabee745b6f52": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -180505,6 +180856,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "9f0e398187ffda304a6bfc70c473ed05da723335": {
+          "authorEmail": "119537181+lilyspiniolas@users.noreply.github.com",
+          "authorLogin": "lilyspiniolas",
+          "authorName": "lilyspiniolas",
+          "committedDate": "2026-11-16T10:12:57Z",
+          "oid": "9f0e398187ffda304a6bfc70c473ed05da723335",
+          "prAuthorLogin": "lilyspiniolas",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-16T10:12:58Z",
+          "prNumber": 9546,
+          "prUrl": "https://github.com/whatwg/html/pull/9546"
+        },
         "9f1415db3871455a85a5e55968af7b7caa2e8ebe": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -181349,6 +181713,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "a0442320781555c99544448e30134662bfc39190": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-11-09T15:17:49Z",
+          "oid": "a0442320781555c99544448e30134662bfc39190",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-09T15:17:50Z",
+          "prNumber": 13216,
+          "prUrl": "https://github.com/whatwg/html/pull/13216"
         },
         "a0474da3f29872681a0c3a6e92328179070b76a4": {
           "authorEmail": "ian@hixie.ch",
@@ -183312,6 +183689,19 @@
           "prMergedAt": "2025-10-31T13:11:37Z",
           "prNumber": 11836,
           "prUrl": "https://github.com/whatwg/html/pull/11836"
+        },
+        "a3865384bc5069c058e1a8f523742af01b24c86f": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-12T13:52:27Z",
+          "oid": "a3865384bc5069c058e1a8f523742af01b24c86f",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T13:52:28Z",
+          "prNumber": 13247,
+          "prUrl": "https://github.com/whatwg/html/pull/13247"
         },
         "a387c7b8986bbac6f5acf1999cac075e76fe577e": {
           "authorEmail": "annevk@annevk.nl",
@@ -186848,6 +187238,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "a92b7ebb88b7ee3cc936b56da2c4d0d847fe6522": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-12T11:12:18Z",
+          "oid": "a92b7ebb88b7ee3cc936b56da2c4d0d847fe6522",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T11:12:19Z",
+          "prNumber": 13248,
+          "prUrl": "https://github.com/whatwg/html/pull/13248"
         },
         "a92f3f2f1b067ae7302b3ec153cdb60655d9f7df": {
           "authorEmail": "ian@hixie.ch",
@@ -193127,6 +193530,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "b351bd67cd4b00cd2ab6c67f4becfb5d433dabc6": {
+          "authorEmail": "sirreal@users.noreply.github.com",
+          "authorLogin": "sirreal",
+          "authorName": "Jon Surrell",
+          "committedDate": "2026-11-11T08:51:28Z",
+          "oid": "b351bd67cd4b00cd2ab6c67f4becfb5d433dabc6",
+          "prAuthorLogin": "sirreal",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T08:51:29Z",
+          "prNumber": 13236,
+          "prUrl": "https://github.com/whatwg/html/pull/13236"
         },
         "b357ac525da54558beaa1ff88f7d11d726733695": {
           "authorEmail": "ian@hixie.ch",
@@ -200174,6 +200590,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "be85290d8d96fca96746c2f4ff29235cc49af0b4": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-11-11T15:35:40Z",
+          "oid": "be85290d8d96fca96746c2f4ff29235cc49af0b4",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T15:35:41Z",
+          "prNumber": 13005,
+          "prUrl": "https://github.com/whatwg/html/pull/13005"
+        },
         "be8552e1656fd70cca2e03be6e00a5d1470e5e4c": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -202045,6 +202474,19 @@
           "prMergedAt": "2019-11-18T18:02:19Z",
           "prNumber": 5073,
           "prUrl": "https://github.com/whatwg/html/pull/5073"
+        },
+        "c18a7c56c963e4b86c653b21f634fb49eb8ba44e": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-11-12T18:08:07Z",
+          "oid": "c18a7c56c963e4b86c653b21f634fb49eb8ba44e",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T18:08:07Z",
+          "prNumber": 13228,
+          "prUrl": "https://github.com/whatwg/html/pull/13228"
         },
         "c196f1bca137b37e4ab420dc79dac2360e5dadec": {
           "authorEmail": "nicolo.ribaudo@gmail.com",
@@ -214318,6 +214760,19 @@
           "prNumber": 11612,
           "prUrl": "https://github.com/whatwg/html/pull/11612"
         },
+        "d446a0c036765a034012f21c7ee1dd6ca994116d": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T07:20:42Z",
+          "oid": "d446a0c036765a034012f21c7ee1dd6ca994116d",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T07:20:43Z",
+          "prNumber": 13232,
+          "prUrl": "https://github.com/whatwg/html/pull/13232"
+        },
         "d44816e145b5b7cc539c0120612dd11affcf9c79": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -219647,6 +220102,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "dce539fbb7eedb2bc8be2e6f06d331504ed6a4d1": {
+          "authorEmail": "ccameron@chromium.org",
+          "authorLogin": "ccameron-chromium",
+          "authorName": "Christopher Cameron",
+          "committedDate": "2026-11-11T06:42:39Z",
+          "oid": "dce539fbb7eedb2bc8be2e6f06d331504ed6a4d1",
+          "prAuthorLogin": "ccameron-chromium",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T06:42:39Z",
+          "prNumber": 11734,
+          "prUrl": "https://github.com/whatwg/html/pull/11734"
         },
         "dce999aac4d9deeefa3b338dd2aeb30c17669bc8": {
           "authorEmail": "d@domenic.me",
@@ -234286,6 +234754,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "f3de25a077a53eec656da9e41e090f5b1f038dbb": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-16T08:04:38Z",
+          "oid": "f3de25a077a53eec656da9e41e090f5b1f038dbb",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-16T08:04:39Z",
+          "prNumber": 13269,
+          "prUrl": "https://github.com/whatwg/html/pull/13269"
+        },
         "f3df21295cc5dbb0b7b59061200ad0ceb14220be": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -240253,6 +240734,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "fce1cbe3bee5f866e2154a2c05aa00dc9398c31b": {
+          "authorEmail": "nrosenthal@google.com",
+          "authorLogin": "noamr",
+          "authorName": "Noam Rosenthal",
+          "committedDate": "2026-11-11T18:50:47Z",
+          "oid": "fce1cbe3bee5f866e2154a2c05aa00dc9398c31b",
+          "prAuthorLogin": "noamr",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T18:50:47Z",
+          "prNumber": 13244,
+          "prUrl": "https://github.com/whatwg/html/pull/13244"
+        },
         "fce5967197a714bf81bb7338c201fb2e8c3433cd": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -242373,9 +242867,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:27Z",
+      "fetchedAt": "2026-11-16T12:43:11Z",
       "repo": "whatwg/html",
-      "totalCount": 12786
+      "totalCount": 12807
     },
     "whatwg/infra@main": {
       "branch": "main",
@@ -243471,6 +243965,19 @@
           "prMergedAt": "2020-01-15T08:14:13Z",
           "prNumber": 115,
           "prUrl": "https://github.com/whatwg/infra/pull/115"
+        },
+        "708bb4cac7934d4a3ae27b7d68ce1fab706c8b97": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T07:16:13Z",
+          "oid": "708bb4cac7934d4a3ae27b7d68ce1fab706c8b97",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T07:16:14Z",
+          "prNumber": 724,
+          "prUrl": "https://github.com/whatwg/infra/pull/724"
         },
         "711cf5315859f82b2569b6bac17d1ace9b895407": {
           "authorEmail": "philip@foolip.org",
@@ -244876,6 +245383,19 @@
           "prNumber": 361,
           "prUrl": "https://github.com/whatwg/infra/pull/361"
         },
+        "f0c9a81337e50baf827cf48a73d856ea4bd8b3e0": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-15T09:08:13Z",
+          "oid": "f0c9a81337e50baf827cf48a73d856ea4bd8b3e0",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-15T09:08:14Z",
+          "prNumber": 726,
+          "prUrl": "https://github.com/whatwg/infra/pull/726"
+        },
         "f1be763cfba23d2fc780b35403074c599e69616e": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -245072,9 +245592,9 @@
           "prUrl": "https://github.com/whatwg/infra/pull/659"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:31Z",
+      "fetchedAt": "2026-11-16T12:43:17Z",
       "repo": "whatwg/infra",
-      "totalCount": 207
+      "totalCount": 209
     },
     "whatwg/mimesniff@main": {
       "branch": "main",
@@ -249929,7 +250449,7 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:34Z",
+      "fetchedAt": "2026-11-16T12:43:19Z",
       "repo": "whatwg/mimesniff",
       "totalCount": 373
     },
@@ -251509,6 +252029,19 @@
           "prNumber": 82,
           "prUrl": "https://github.com/whatwg/notifications/pull/82"
         },
+        "8d7d9eeedf108f7f1973a7141c19f3edd445386d": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T14:37:40Z",
+          "oid": "8d7d9eeedf108f7f1973a7141c19f3edd445386d",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T14:37:41Z",
+          "prNumber": 249,
+          "prUrl": "https://github.com/whatwg/notifications/pull/249"
+        },
         "8df0e6fd921cb9ff21207a31834aa796f260a745": {
           "authorEmail": "annevk@opera.com",
           "authorLogin": "annevk",
@@ -252068,6 +252601,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "b5ae3f28540948e333e6a57eafbf4b9b4556d905": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-12T11:53:24Z",
+          "oid": "b5ae3f28540948e333e6a57eafbf4b9b4556d905",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T11:53:25Z",
+          "prNumber": 247,
+          "prUrl": "https://github.com/whatwg/notifications/pull/247"
+        },
         "b74954014bdcb332c227c96daa10abb51518b8a9": {
           "authorEmail": "philip@foolip.org",
           "authorLogin": "foolip",
@@ -252236,6 +252782,19 @@
           "prMergedAt": "2020-04-01T08:46:28Z",
           "prNumber": 155,
           "prUrl": "https://github.com/whatwg/notifications/pull/155"
+        },
+        "cb090a5807632383bb35f1127d37392d13a59ebe": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-12T11:20:23Z",
+          "oid": "cb090a5807632383bb35f1127d37392d13a59ebe",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T11:20:24Z",
+          "prNumber": 248,
+          "prUrl": "https://github.com/whatwg/notifications/pull/248"
         },
         "cc215ded0e3549a83cfe5675ef134eaf86fe9634": {
           "authorEmail": "annevk@opera.com",
@@ -253018,9 +253577,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:36Z",
+      "fetchedAt": "2026-11-16T12:43:24Z",
       "repo": "whatwg/notifications",
-      "totalCount": 237
+      "totalCount": 240
     },
     "whatwg/quirks@main": {
       "branch": "main",
@@ -255093,7 +255652,7 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:48Z",
+      "fetchedAt": "2026-11-16T12:43:40Z",
       "repo": "whatwg/quirks",
       "totalCount": 159
     },
@@ -255190,6 +255749,19 @@
           "prMergedAt": "2013-11-06T22:44:34Z",
           "prNumber": 13,
           "prUrl": "https://github.com/WICG/serial/pull/13"
+        },
+        "09e53fdf2def3fe4d6d7c1b7653ecbed1e08ad31": {
+          "authorEmail": "111466895+alvinjiooo@users.noreply.github.com",
+          "authorLogin": "alvinjiooo",
+          "authorName": "Alvin Ji",
+          "committedDate": "2026-11-13T21:45:20Z",
+          "oid": "09e53fdf2def3fe4d6d7c1b7653ecbed1e08ad31",
+          "prAuthorLogin": "alvinjiooo",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-13T21:45:21Z",
+          "prNumber": 244,
+          "prUrl": "https://github.com/whatwg/serial/pull/244"
         },
         "0a52ad90d529ec97af688c4cf569452cfa44673a": {
           "authorEmail": "reillyeon@users.noreply.github.com",
@@ -256739,9 +257311,9 @@
           "prUrl": "https://github.com/WICG/serial/pull/225"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:44Z",
+      "fetchedAt": "2026-11-16T12:43:34Z",
       "repo": "whatwg/serial",
-      "totalCount": 126
+      "totalCount": 127
     },
     "whatwg/storage@main": {
       "branch": "main",
@@ -258164,7 +258736,7 @@
           "prUrl": "https://github.com/whatwg/storage/pull/64"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:53Z",
+      "fetchedAt": "2026-11-16T12:43:44Z",
       "repo": "whatwg/storage",
       "totalCount": 109
     },
@@ -271978,7 +272550,7 @@
           "prUrl": "https://github.com/whatwg/streams/pull/710"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:57Z",
+      "fetchedAt": "2026-11-16T12:43:48Z",
       "repo": "whatwg/streams",
       "totalCount": 1062
     },
@@ -272194,7 +272766,7 @@
           "prUrl": "https://github.com/whatwg/testutils/pull/13"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:58Z",
+      "fetchedAt": "2026-11-16T12:43:49Z",
       "repo": "whatwg/testutils",
       "totalCount": 16
     },
@@ -274891,6 +275463,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "47721bbd2d518f249ae63d08b81514c2d13546d8": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T09:16:01Z",
+          "oid": "47721bbd2d518f249ae63d08b81514c2d13546d8",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T09:16:02Z",
+          "prNumber": 937,
+          "prUrl": "https://github.com/whatwg/url/pull/937"
         },
         "47efa0043d677fb51169cde72b60703bd8de83e3": {
           "authorEmail": "alwinb@users.noreply.github.com",
@@ -277608,6 +278193,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "98f0114d26972125803acbdc04e34e5d4ead7d6e": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T07:39:04Z",
+          "oid": "98f0114d26972125803acbdc04e34e5d4ead7d6e",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T07:39:05Z",
+          "prNumber": 936,
+          "prUrl": "https://github.com/whatwg/url/pull/936"
         },
         "990295a481ba5b9ababf2e0c37dcd4b1d577e41a": {
           "authorEmail": "annevk@annevk.nl",
@@ -281484,9 +282082,9 @@
           "prUrl": "https://github.com/whatwg/url/pull/780"
         }
       },
-      "fetchedAt": "2026-11-09T12:51:00Z",
+      "fetchedAt": "2026-11-16T12:43:54Z",
       "repo": "whatwg/url",
-      "totalCount": 714
+      "totalCount": 716
     },
     "whatwg/urlpattern@main": {
       "branch": "main",
@@ -282751,6 +283349,19 @@
           "prMergedAt": "2022-01-11T18:08:09Z",
           "prNumber": 155,
           "prUrl": "https://github.com/whatwg/urlpattern/pull/155"
+        },
+        "737de6289dd32dd7ec1384bdf4bdf9a6f5f67258": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-13T06:04:51Z",
+          "oid": "737de6289dd32dd7ec1384bdf4bdf9a6f5f67258",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-13T06:04:52Z",
+          "prNumber": 291,
+          "prUrl": "https://github.com/whatwg/urlpattern/pull/291"
         },
         "7433cae102d54af46d07747e54336fedae5a19e5": {
           "authorEmail": "wanderview@chromium.org",
@@ -284378,9 +284989,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:51:02Z",
+      "fetchedAt": "2026-11-16T12:43:58Z",
       "repo": "whatwg/urlpattern",
-      "totalCount": 222
+      "totalCount": 223
     },
     "whatwg/usb@main": {
       "branch": "main",
@@ -288143,7 +288754,7 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:50:46Z",
+      "fetchedAt": "2026-11-16T12:43:37Z",
       "repo": "whatwg/usb",
       "totalCount": 289
     },
@@ -289475,6 +290086,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "0d862c6573d0ecca327b7ba00210e7c051c988b3": {
+          "authorEmail": "new170527@kaist.ac.kr",
+          "authorLogin": "shinwonho",
+          "authorName": "Wonho",
+          "committedDate": "2026-11-10T13:35:59Z",
+          "oid": "0d862c6573d0ecca327b7ba00210e7c051c988b3",
+          "prAuthorLogin": "shinwonho",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-10T13:36:00Z",
+          "prNumber": 1671,
+          "prUrl": "https://github.com/whatwg/webidl/pull/1671"
         },
         "0da63cdd3b7841f59816c530697156b8171506f5": {
           "authorEmail": "d@domenic.me",
@@ -295807,6 +296431,19 @@
           "prNumber": 4,
           "prUrl": "https://github.com/whatwg/webidl/pull/4"
         },
+        "54a5f2de6a34e27a517a49370bc07d8943b0be11": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-14T14:18:30Z",
+          "oid": "54a5f2de6a34e27a517a49370bc07d8943b0be11",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-14T14:18:31Z",
+          "prNumber": 1675,
+          "prUrl": "https://github.com/whatwg/webidl/pull/1675"
+        },
         "54ab19f694dc3b5c1ac7745c2d98b7baa69f890b": {
           "authorEmail": "cam@mcc.id.au",
           "authorLogin": "heycam",
@@ -300578,6 +301215,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "8c0b51ae42d62a17dac370f071d9116f36b30dbe": {
+          "authorEmail": "f52985@gmail.com",
+          "authorLogin": "f52985",
+          "authorName": "Dongjun Youn / \uc724\ub3d9\uc900",
+          "committedDate": "2026-11-13T07:43:08Z",
+          "oid": "8c0b51ae42d62a17dac370f071d9116f36b30dbe",
+          "prAuthorLogin": "f52985",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-13T07:43:08Z",
+          "prNumber": 1674,
+          "prUrl": "https://github.com/whatwg/webidl/pull/1674"
+        },
         "8c11c7ee31072c828e514d3c54bff46f94da3428": {
           "authorEmail": "xfq.free@gmail.com",
           "authorLogin": "xfq",
@@ -305141,6 +305791,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "bb41d791bc1b4f130d6229fc4feea3edaa010081": {
+          "authorEmail": "50018375+ShinWonho@users.noreply.github.com",
+          "authorLogin": "shinwonho",
+          "authorName": "ShinWonho",
+          "committedDate": "2026-11-10T12:26:35Z",
+          "oid": "bb41d791bc1b4f130d6229fc4feea3edaa010081",
+          "prAuthorLogin": "shinwonho",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-10T12:26:35Z",
+          "prNumber": 1667,
+          "prUrl": "https://github.com/whatwg/webidl/pull/1667"
+        },
         "bb78e1adf160bc3768ddd2d95c92eb85177b7da7": {
           "authorEmail": "cam@mcc.id.au",
           "authorLogin": "heycam",
@@ -307727,6 +308390,19 @@
           "prMergedAt": "2019-02-25T16:27:30Z",
           "prNumber": 654,
           "prUrl": "https://github.com/whatwg/webidl/pull/654"
+        },
+        "d55d45828c816de7bd8203ee4c847ac672bb0739": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T16:07:37Z",
+          "oid": "d55d45828c816de7bd8203ee4c847ac672bb0739",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T16:07:38Z",
+          "prNumber": 1673,
+          "prUrl": "https://github.com/whatwg/webidl/pull/1673"
         },
         "d58e093335fade8c7e130243133fa0c41c6627e4": {
           "authorEmail": "cam@mcc.id.au",
@@ -311408,9 +312084,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:51:08Z",
+      "fetchedAt": "2026-11-16T12:44:03Z",
       "repo": "whatwg/webidl",
-      "totalCount": 1789
+      "totalCount": 1794
     },
     "whatwg/websockets@main": {
       "branch": "main",
@@ -311544,6 +312220,19 @@
           "prMergedAt": "2021-12-01T13:01:59Z",
           "prNumber": 6,
           "prUrl": "https://github.com/whatwg/websockets/pull/6"
+        },
+        "3caaf1454e17fa1ad76830dc2af8f89616cea73b": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-12T13:38:50Z",
+          "oid": "3caaf1454e17fa1ad76830dc2af8f89616cea73b",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-12T13:38:51Z",
+          "prNumber": 79,
+          "prUrl": "https://github.com/whatwg/websockets/pull/79"
         },
         "441f426b876c6e418268b8e97cdb1778b345edcc": {
           "authorEmail": "ricea@chromium.org",
@@ -311806,9 +312495,9 @@
           "prUrl": "https://github.com/whatwg/websockets/pull/5"
         }
       },
-      "fetchedAt": "2026-11-09T12:50:28Z",
+      "fetchedAt": "2026-11-16T12:43:12Z",
       "repo": "whatwg/websockets",
-      "totalCount": 30
+      "totalCount": 31
     },
     "whatwg/xhr@main": {
       "branch": "main",
@@ -313489,6 +314178,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "58093a166546de227aa34dc2261d550e8872988b": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-11-11T07:30:38Z",
+          "oid": "58093a166546de227aa34dc2261d550e8872988b",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-11-11T07:30:39Z",
+          "prNumber": 414,
+          "prUrl": "https://github.com/whatwg/xhr/pull/414"
         },
         "5949511423b57856a7edaf8fdad80510d98c0435": {
           "authorEmail": "annevk@opera.com",
@@ -316936,9 +317638,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-11-09T12:51:11Z",
+      "fetchedAt": "2026-11-16T12:44:07Z",
       "repo": "whatwg/xhr",
-      "totalCount": 394
+      "totalCount": 395
     }
   },
   "version": 2
