@@ -6910,7 +6910,7 @@
   },
   "branch": "main",
   "disclaimer": "Entity attribution uses the latest public GitHub organization memberships and participant-data contacts at generation time. Historical employer changes are not reconstructed; past contributions are credited to the current visible entity affiliation.",
-  "generatedAt": "2026-11-23T14:38:35Z",
+  "generatedAt": "2026-11-24T11:25:22Z",
   "inputs": {
     "affiliationSource": "user-orgs",
     "creditDirectCommits": true,
@@ -6928,7 +6928,7 @@
       "GITHUB_ACTOR": "zcorpan",
       "GITHUB_REF_NAME": "main",
       "GITHUB_REPOSITORY": "zcorpan/whatwg-contrib-report",
-      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_RUN_ATTEMPT": "2",
       "GITHUB_RUN_ID": "45195614871",
       "GITHUB_RUN_NUMBER": "32",
       "GITHUB_SHA": "9fcd6c9c4ab8298708fff792343628091b0a27db",
@@ -6940,21 +6940,21 @@
     "sources": {
       "entities": {
         "byteLength": 68847,
-        "fetchedAt": "2026-11-23T14:34:37Z",
+        "fetchedAt": "2026-11-24T11:20:45Z",
         "pinnedUrl": "https://raw.githubusercontent.com/whatwg/participant-data/5263eb831005a107d5ff9d96fec9a428023c0c43/entities.json",
         "sha256": "87f62a912313aaac4b3481939d746103bd34911186c6f9f2bd9ef7dca5beb49c",
         "url": "https://raw.githubusercontent.com/whatwg/participant-data/main/entities.json"
       },
       "individuals": {
         "byteLength": 169895,
-        "fetchedAt": "2026-11-23T14:34:38Z",
+        "fetchedAt": "2026-11-24T11:20:46Z",
         "pinnedUrl": "https://raw.githubusercontent.com/whatwg/participant-data/5263eb831005a107d5ff9d96fec9a428023c0c43/individuals.json",
         "sha256": "bd5742edd47e0a3a42210919b3e2ec6acc89281b6de5f3466c0d0d5566cb76fa",
         "url": "https://raw.githubusercontent.com/whatwg/participant-data/main/individuals.json"
       },
       "sg-db": {
         "byteLength": 24319,
-        "fetchedAt": "2026-11-23T14:34:36Z",
+        "fetchedAt": "2026-11-24T11:20:43Z",
         "pinnedUrl": "https://raw.githubusercontent.com/whatwg/sg/f900d0a4adeb38c5eee83c6c228781c3e15629c3/db.json",
         "sha256": "c008d39cc3adf8e23f2f4ea54f29aa22e451bae54010f83ad105ad58deda0502",
         "url": "https://raw.githubusercontent.com/whatwg/sg/main/db.json"
@@ -9644,8 +9644,8 @@
       "name": "Encoding",
       "noLoginCommits": 1,
       "repoFetch": {
-        "newCommitsFetched": 1,
-        "pagesFetched": 2,
+        "newCommitsFetched": 0,
+        "pagesFetched": 1,
         "repositoryFound": true,
         "stoppedOnCache": true,
         "totalCount": 513
@@ -12196,8 +12196,8 @@
       "name": "Fetch",
       "noLoginCommits": 4,
       "repoFetch": {
-        "newCommitsFetched": 1,
-        "pagesFetched": 2,
+        "newCommitsFetched": 0,
+        "pagesFetched": 1,
         "repositoryFound": true,
         "stoppedOnCache": true,
         "totalCount": 1100
@@ -19741,8 +19741,8 @@
       "name": "HTML",
       "noLoginCommits": 12,
       "repoFetch": {
-        "newCommitsFetched": 12,
-        "pagesFetched": 2,
+        "newCommitsFetched": 0,
+        "pagesFetched": 1,
         "repositoryFound": true,
         "stoppedOnCache": true,
         "totalCount": 12819
@@ -22884,8 +22884,8 @@
       "name": "WebSerial",
       "noLoginCommits": 1,
       "repoFetch": {
-        "newCommitsFetched": 1,
-        "pagesFetched": 2,
+        "newCommitsFetched": 0,
+        "pagesFetched": 1,
         "repositoryFound": true,
         "stoppedOnCache": true,
         "totalCount": 128
@@ -27131,8 +27131,8 @@
       "name": "URL",
       "noLoginCommits": 3,
       "repoFetch": {
-        "newCommitsFetched": 1,
-        "pagesFetched": 2,
+        "newCommitsFetched": 0,
+        "pagesFetched": 1,
         "repositoryFound": true,
         "stoppedOnCache": true,
         "totalCount": 717
