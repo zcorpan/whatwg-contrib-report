@@ -9819,7 +9819,7 @@
           "prUrl": "https://github.com/whatwg/bluetooth/pull/492"
         }
       },
-      "fetchedAt": "2026-12-14T20:49:09Z",
+      "fetchedAt": "2026-12-21T11:46:51Z",
       "repo": "whatwg/bluetooth",
       "totalCount": 755
     },
@@ -10489,6 +10489,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "3873bb0a81605242fc120b7586168ac28a3e5f2d": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T06:34:12Z",
+          "oid": "3873bb0a81605242fc120b7586168ac28a3e5f2d",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T06:34:13Z",
+          "prNumber": 302,
+          "prUrl": "https://github.com/whatwg/compat/pull/302"
+        },
         "3948cc06c3a13b6afa76ea4db1d6b74554ee0eda": {
           "authorEmail": "philip@foolip.org",
           "authorLogin": "foolip",
@@ -10800,6 +10813,19 @@
           "prMergedAt": "2023-04-22T02:49:23Z",
           "prNumber": 241,
           "prUrl": "https://github.com/whatwg/compat/pull/241"
+        },
+        "59bd280dff00ebae417324c888bbe6378c14eeea": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:37:08Z",
+          "oid": "59bd280dff00ebae417324c888bbe6378c14eeea",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:37:09Z",
+          "prNumber": 303,
+          "prUrl": "https://github.com/whatwg/compat/pull/303"
         },
         "59cc15a23a4c8fb8a07e3ce61834f7344d6aa8a8": {
           "authorEmail": "miket@mozilla.com",
@@ -12752,9 +12778,9 @@
           "prUrl": "https://github.com/whatwg/compat/pull/198"
         }
       },
-      "fetchedAt": "2026-12-14T20:48:28Z",
+      "fetchedAt": "2026-12-21T11:46:10Z",
       "repo": "whatwg/compat",
-      "totalCount": 225
+      "totalCount": 227
     },
     "whatwg/compression@main": {
       "branch": "main",
@@ -13669,6 +13695,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "8504fd848e3c80e93ba2816cdee980c9317605a8": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:36:54Z",
+          "oid": "8504fd848e3c80e93ba2816cdee980c9317605a8",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:36:55Z",
+          "prNumber": 88,
+          "prUrl": "https://github.com/whatwg/compression/pull/88"
+        },
         "85b3211f8a22133458a9c9c83d1e7a2645a1f640": {
           "authorEmail": "ricea@chromium.org",
           "authorLogin": "ricea",
@@ -14306,6 +14345,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "cb40dba63482fd024c88c79a8422f5d61713ea3f": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-20T07:24:28Z",
+          "oid": "cb40dba63482fd024c88c79a8422f5d61713ea3f",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-20T07:24:29Z",
+          "prNumber": 87,
+          "prUrl": "https://github.com/whatwg/compression/pull/87"
+        },
         "cccbfb6038a961c0a9673021ae2a09e5d4ed0bba": {
           "authorEmail": "pthatcher@google.com",
           "authorLogin": "pthatcherg",
@@ -14723,9 +14775,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:24Z",
+      "fetchedAt": "2026-12-21T11:47:10Z",
       "repo": "whatwg/compression",
-      "totalCount": 151
+      "totalCount": 153
     },
     "whatwg/console@main": {
       "branch": "main",
@@ -15614,6 +15666,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "70e6b50cdd50d8175c400f0d3f454627ffd4b660": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:49:45Z",
+          "oid": "70e6b50cdd50d8175c400f0d3f454627ffd4b660",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:49:46Z",
+          "prNumber": 260,
+          "prUrl": "https://github.com/whatwg/console/pull/260"
+        },
         "72187bb9f021a33a98a3c6af9ebc1fea5d24041a": {
           "authorEmail": "d@domenic.me",
           "authorLogin": "domenic",
@@ -16407,6 +16472,19 @@
           "prNumber": 45,
           "prUrl": "https://github.com/whatwg/console/pull/45"
         },
+        "d35752d1fdce8e6410525a6025d54849b41d3457": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T17:47:13Z",
+          "oid": "d35752d1fdce8e6410525a6025d54849b41d3457",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T17:47:14Z",
+          "prNumber": 259,
+          "prUrl": "https://github.com/whatwg/console/pull/259"
+        },
         "d754102bbe2e014e3bab8dea5f74ae8521430f8a": {
           "authorEmail": "d@domenic.me",
           "authorLogin": "domenic",
@@ -16642,9 +16720,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:48:31Z",
+      "fetchedAt": "2026-12-21T11:46:14Z",
       "repo": "whatwg/console",
-      "totalCount": 147
+      "totalCount": 149
     },
     "whatwg/cookiestore@main": {
       "branch": "main",
@@ -16921,6 +16999,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "0e66a617ac53406af1c72700a1c712cfcb0ab2ad": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:36:39Z",
+          "oid": "0e66a617ac53406af1c72700a1c712cfcb0ab2ad",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:36:40Z",
+          "prNumber": 313,
+          "prUrl": "https://github.com/whatwg/cookiestore/pull/313"
         },
         "0f7d2b4c421c7ea7db72b3e1b3df32c719857ce3": {
           "authorEmail": "jsbell@chromium.org",
@@ -18130,6 +18221,19 @@
           "prMergedAt": "2026-04-20T07:57:42Z",
           "prNumber": 300,
           "prUrl": "https://github.com/whatwg/cookiestore/pull/300"
+        },
+        "55333bac80ce76b31022cc3c78fd7af65839eb75": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-18T12:06:17Z",
+          "oid": "55333bac80ce76b31022cc3c78fd7af65839eb75",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T12:06:18Z",
+          "prNumber": 312,
+          "prUrl": "https://github.com/whatwg/cookiestore/pull/312"
         },
         "55d6e2ed1597c225af15caff49ca7ea320936bfa": {
           "authorEmail": "bsittler@gmail.com",
@@ -21603,9 +21707,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:48:44Z",
+      "fetchedAt": "2026-12-21T11:46:25Z",
       "repo": "whatwg/cookiestore",
-      "totalCount": 381
+      "totalCount": 383
     },
     "whatwg/dom@main": {
       "branch": "main",
@@ -30866,6 +30970,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "5de992c71b612540aaacb8a57ce342fdb5493b25": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-15T12:57:38Z",
+          "oid": "5de992c71b612540aaacb8a57ce342fdb5493b25",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T12:57:39Z",
+          "prNumber": 1540,
+          "prUrl": "https://github.com/whatwg/dom/pull/1540"
+        },
         "5e2a88dfc1434c63558c70a3fb7b4f160a35a052": {
           "authorEmail": "ms2ger@gmail.com",
           "authorLogin": "ms2ger",
@@ -31424,6 +31541,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "626e1cbfd963399ea579e3de3b297a5effaed252": {
+          "authorEmail": "lwarlow@igalia.com",
+          "authorLogin": "lukewarlow",
+          "authorName": "Luke Warlow",
+          "committedDate": "2026-12-15T16:38:28Z",
+          "oid": "626e1cbfd963399ea579e3de3b297a5effaed252",
+          "prAuthorLogin": "lukewarlow",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T16:38:29Z",
+          "prNumber": 1519,
+          "prUrl": "https://github.com/whatwg/dom/pull/1519"
         },
         "627eeaac169fd8fdec851f1907e20a9b155898cb": {
           "authorEmail": "annevk@annevk.nl",
@@ -32867,6 +32997,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "6fb798e2b202144e81c9f2a518ff5aaf3617699e": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T06:02:07Z",
+          "oid": "6fb798e2b202144e81c9f2a518ff5aaf3617699e",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T06:02:08Z",
+          "prNumber": 1542,
+          "prUrl": "https://github.com/whatwg/dom/pull/1542"
         },
         "7012c3e1958965d87ce935a494edca2a8d8d3d89": {
           "authorEmail": "ms2ger@gmail.com",
@@ -40395,6 +40538,19 @@
           "prNumber": 886,
           "prUrl": "https://github.com/whatwg/dom/pull/886"
         },
+        "b86566b9cb3a6bd21feaf0ebc9e8c61a78f68111": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:36:23Z",
+          "oid": "b86566b9cb3a6bd21feaf0ebc9e8c61a78f68111",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:36:24Z",
+          "prNumber": 1543,
+          "prUrl": "https://github.com/whatwg/dom/pull/1543"
+        },
         "b877144db96bd488d78a5946d4022e2267318b6b": {
           "authorEmail": "fbraun+gh@mozilla.com",
           "authorLogin": "mozfreddyb",
@@ -40628,6 +40784,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "ba5309d37abe7f9e12838eb2239830ac40b57f9b": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-19T14:25:50Z",
+          "oid": "ba5309d37abe7f9e12838eb2239830ac40b57f9b",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-19T14:25:51Z",
+          "prNumber": 1529,
+          "prUrl": "https://github.com/whatwg/dom/pull/1529"
         },
         "ba93f8f6a24fd5dc1d11c9b34e55508e955755d4": {
           "authorEmail": "annevk@opera.com",
@@ -43969,6 +44138,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "dcd2afda27250eb3e76b1c1b0a80d4ab4625bf56": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-15T17:03:36Z",
+          "oid": "dcd2afda27250eb3e76b1c1b0a80d4ab4625bf56",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T17:03:37Z",
+          "prNumber": 1541,
+          "prUrl": "https://github.com/whatwg/dom/pull/1541"
         },
         "dcf1b8b0cd49c24c927bb875a7f3a18ac1ac9d69": {
           "authorEmail": "annevk@opera.com",
@@ -47637,9 +47819,9 @@
           "prUrl": "https://github.com/whatwg/dom/pull/971"
         }
       },
-      "fetchedAt": "2026-12-14T20:48:37Z",
+      "fetchedAt": "2026-12-21T11:46:18Z",
       "repo": "whatwg/dom",
-      "totalCount": 2002
+      "totalCount": 2008
     },
     "whatwg/encoding@main": {
       "branch": "main",
@@ -48059,6 +48241,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "12e5ae955f719d0cbb597547af9e1c68b28db923": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:36:14Z",
+          "oid": "12e5ae955f719d0cbb597547af9e1c68b28db923",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:36:15Z",
+          "prNumber": 375,
+          "prUrl": "https://github.com/whatwg/encoding/pull/375"
         },
         "1313abbfe5def3a17edf0aee4fb7bc523a146e70": {
           "authorEmail": "annevk@annevk.nl",
@@ -48813,6 +49008,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "2e7ee1f8bbbb92f5d35a932e72fb01f8e1bc84ca": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T13:12:35Z",
+          "oid": "2e7ee1f8bbbb92f5d35a932e72fb01f8e1bc84ca",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T13:12:35Z",
+          "prNumber": 372,
+          "prUrl": "https://github.com/whatwg/encoding/pull/372"
         },
         "2e9e19082fb92ce794d22b325fd5952a1d930756": {
           "authorEmail": "annevk@annevk.nl",
@@ -54053,6 +54261,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "f250f23fc0573ab606caee5eb34aee4ab019e033": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T06:02:33Z",
+          "oid": "f250f23fc0573ab606caee5eb34aee4ab019e033",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T06:02:34Z",
+          "prNumber": 374,
+          "prUrl": "https://github.com/whatwg/encoding/pull/374"
+        },
         "f2c66828cebdf1fd79b1735e76ee984b796ba8b5": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -54327,9 +54548,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:48:42Z",
+      "fetchedAt": "2026-12-21T11:46:21Z",
       "repo": "whatwg/encoding",
-      "totalCount": 514
+      "totalCount": 517
     },
     "whatwg/fetch@main": {
       "branch": "main",
@@ -58493,6 +58714,19 @@
           "prMergedAt": "2022-12-22T14:15:41Z",
           "prNumber": 1569,
           "prUrl": "https://github.com/whatwg/fetch/pull/1569"
+        },
+        "4655e3be9ac682509c6da6ad585467a6659e7421": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-19T10:06:57Z",
+          "oid": "4655e3be9ac682509c6da6ad585467a6659e7421",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-19T10:06:58Z",
+          "prNumber": 1990,
+          "prUrl": "https://github.com/whatwg/fetch/pull/1990"
         },
         "4775fcb48042c8411df497c0b7cf167b4240004f": {
           "authorEmail": "TimvdLippe@users.noreply.github.com",
@@ -64071,6 +64305,32 @@
           "prNumber": null,
           "prUrl": null
         },
+        "a6bf6049c21a475a4eb11e747021201174f1d683": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:36:04Z",
+          "oid": "a6bf6049c21a475a4eb11e747021201174f1d683",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:36:05Z",
+          "prNumber": 1994,
+          "prUrl": "https://github.com/whatwg/fetch/pull/1994"
+        },
+        "a6c7985c776d7ee1ef95b055793facdf9bc3a191": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T06:02:55Z",
+          "oid": "a6c7985c776d7ee1ef95b055793facdf9bc3a191",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T06:02:56Z",
+          "prNumber": 1993,
+          "prUrl": "https://github.com/whatwg/fetch/pull/1993"
+        },
         "a74b317de6164cc8d599f31a762c11d2e100107c": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -64473,6 +64733,19 @@
           "prMergedAt": "2020-08-21T14:56:21Z",
           "prNumber": 1079,
           "prUrl": "https://github.com/whatwg/fetch/pull/1079"
+        },
+        "ade3dbb666e5e0f613c60396bdc8db7e160f6265": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-17T14:23:37Z",
+          "oid": "ade3dbb666e5e0f613c60396bdc8db7e160f6265",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-17T14:23:38Z",
+          "prNumber": 1973,
+          "prUrl": "https://github.com/whatwg/fetch/pull/1973"
         },
         "adec3d2bf35726b46dd6c0079ff01dba8e154711": {
           "authorEmail": "annevk@annevk.nl",
@@ -65045,6 +65318,19 @@
           "prMergedAt": "2019-08-08T09:12:24Z",
           "prNumber": 906,
           "prUrl": "https://github.com/whatwg/fetch/pull/906"
+        },
+        "b800734ae77db6f801756e8af058a435623f1f43": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-19T10:55:38Z",
+          "oid": "b800734ae77db6f801756e8af058a435623f1f43",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-19T10:55:39Z",
+          "prNumber": 1987,
+          "prUrl": "https://github.com/whatwg/fetch/pull/1987"
         },
         "b81881daad0ab1343ae2b265d9345cdfaf56288e": {
           "authorEmail": "annevk@annevk.nl",
@@ -68674,9 +68960,9 @@
           "prUrl": "https://github.com/whatwg/fetch/pull/742"
         }
       },
-      "fetchedAt": "2026-12-14T20:48:49Z",
+      "fetchedAt": "2026-12-21T11:46:29Z",
       "repo": "whatwg/fetch",
-      "totalCount": 1103
+      "totalCount": 1108
     },
     "whatwg/fs@main": {
       "branch": "main",
@@ -69382,6 +69668,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "41e41be5cd13b2edebd10c1aefa50029a416e29f": {
+          "authorEmail": "abienner@mozilla.com",
+          "authorLogin": "arnaudbienner",
+          "authorName": "ArnaudBienner",
+          "committedDate": "2026-12-17T15:07:22Z",
+          "oid": "41e41be5cd13b2edebd10c1aefa50029a416e29f",
+          "prAuthorLogin": "arnaudbienner",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-17T15:07:23Z",
+          "prNumber": 199,
+          "prUrl": "https://github.com/whatwg/fs/pull/199"
         },
         "41f99c97c4e32ebc1f49d380716e0dda45672ea2": {
           "authorEmail": "mek@chromium.org",
@@ -70306,6 +70605,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "90a9c1fc9223cfb17ae2bfa120b086ee86507a6b": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:35:54Z",
+          "oid": "90a9c1fc9223cfb17ae2bfa120b086ee86507a6b",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:35:55Z",
+          "prNumber": 202,
+          "prUrl": "https://github.com/whatwg/fs/pull/202"
+        },
         "9136a8e8f379539fec78d2cec01886b39e032a25": {
           "authorEmail": "tomac@google.com",
           "authorLogin": "tomayac",
@@ -70982,6 +71294,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "cc418de174a616897cba8ea285c72d0f249de2c1": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-18T12:04:46Z",
+          "oid": "cc418de174a616897cba8ea285c72d0f249de2c1",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T12:04:47Z",
+          "prNumber": 200,
+          "prUrl": "https://github.com/whatwg/fs/pull/200"
+        },
         "cd55e5582e9c915c6341479bceaa4216f7a05413": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -71555,9 +71880,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:20Z",
+      "fetchedAt": "2026-12-21T11:47:05Z",
       "repo": "whatwg/fs",
-      "totalCount": 221
+      "totalCount": 224
     },
     "whatwg/fullscreen@main": {
       "branch": "main",
@@ -72823,6 +73148,19 @@
           "prNumber": 195,
           "prUrl": "https://github.com/whatwg/fullscreen/pull/195"
         },
+        "4e75131a85b29340e012efc8ccdb92e828da6e87": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:45:18Z",
+          "oid": "4e75131a85b29340e012efc8ccdb92e828da6e87",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:45:19Z",
+          "prNumber": 268,
+          "prUrl": "https://github.com/whatwg/fullscreen/pull/268"
+        },
         "4e930868afa0d1b67a569087155ddab85ec19b49": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -73849,6 +74187,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "942664e5b0d456d56a505e66b33219b34022cb07": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-19T11:16:48Z",
+          "oid": "942664e5b0d456d56a505e66b33219b34022cb07",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-19T11:16:49Z",
+          "prNumber": 267,
+          "prUrl": "https://github.com/whatwg/fullscreen/pull/267"
         },
         "946d3ec0b8bb607c2ad4dfb67f17e444f9dc42de": {
           "authorEmail": "philip@foolip.org",
@@ -75125,9 +75476,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:48:51Z",
+      "fetchedAt": "2026-12-21T11:46:33Z",
       "repo": "whatwg/fullscreen",
-      "totalCount": 274
+      "totalCount": 276
     },
     "whatwg/hid@main": {
       "branch": "main",
@@ -76537,7 +76888,7 @@
           "prUrl": "https://github.com/whatwg/hid/pull/27"
         }
       },
-      "fetchedAt": "2026-12-14T20:49:11Z",
+      "fetchedAt": "2026-12-21T11:46:53Z",
       "repo": "whatwg/hid",
       "totalCount": 108
     },
@@ -89518,6 +89869,19 @@
           "prNumber": 3909,
           "prUrl": "https://github.com/whatwg/html/pull/3909"
         },
+        "1428a41f3efae0bb9cfaded4cf7c611a335574c3": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-15T13:30:17Z",
+          "oid": "1428a41f3efae0bb9cfaded4cf7c611a335574c3",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T13:30:18Z",
+          "prNumber": 13133,
+          "prUrl": "https://github.com/whatwg/html/pull/13133"
+        },
         "1429dacd2e77acac983ac1a504cc2fbd435f9cb6": {
           "authorEmail": "jarhar@chromium.org",
           "authorLogin": "josepharhar",
@@ -94315,6 +94679,19 @@
           "prNumber": 2387,
           "prUrl": "https://github.com/whatwg/html/pull/2387"
         },
+        "1c0bcf614d5a53b2d1032a0b9de16ee398174f2a": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T14:54:43Z",
+          "oid": "1c0bcf614d5a53b2d1032a0b9de16ee398174f2a",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T14:54:44Z",
+          "prNumber": 13453,
+          "prUrl": "https://github.com/whatwg/html/pull/13453"
+        },
         "1c0dc401f29b4c3a0bc54eb5ba6f7726af86dd82": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -97617,6 +97994,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "213fe916cef8f9cf1da337cf6f29506d8fefdbe1": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-15T15:43:48Z",
+          "oid": "213fe916cef8f9cf1da337cf6f29506d8fefdbe1",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T15:43:49Z",
+          "prNumber": 13433,
+          "prUrl": "https://github.com/whatwg/html/pull/13433"
+        },
         "214010c3d6731566087936c4b9345a61dc76a0cc": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -100698,6 +101088,19 @@
           "prNumber": 9185,
           "prUrl": "https://github.com/whatwg/html/pull/9185"
         },
+        "25e12555fc0c5d7156fa37c4f558dec238393625": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T14:55:32Z",
+          "oid": "25e12555fc0c5d7156fa37c4f558dec238393625",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T14:55:33Z",
+          "prNumber": 13454,
+          "prUrl": "https://github.com/whatwg/html/pull/13454"
+        },
         "25e6092f44f0c70381181c9d3834364ebfff7073": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -103414,6 +103817,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "29c0250f039c956376be19d1bd62310935c1cec5": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-17T09:46:17Z",
+          "oid": "29c0250f039c956376be19d1bd62310935c1cec5",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-17T09:46:17Z",
+          "prNumber": 13441,
+          "prUrl": "https://github.com/whatwg/html/pull/13441"
         },
         "29c2ab6e671ee37d45b4b78fa75c5c5f0caf4293": {
           "authorEmail": "d@domenic.me",
@@ -111462,6 +111878,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "36250a2a85b308a1bf165497ef180b3047814198": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-15T17:03:17Z",
+          "oid": "36250a2a85b308a1bf165497ef180b3047814198",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T17:03:18Z",
+          "prNumber": 13447,
+          "prUrl": "https://github.com/whatwg/html/pull/13447"
+        },
         "362c9315971af63dbba49ef171644312c721444f": {
           "authorEmail": "fserb@fserb.com.br",
           "authorLogin": "fserb",
@@ -113008,6 +113437,19 @@
           "prMergedAt": "2015-10-14T16:41:59Z",
           "prNumber": 244,
           "prUrl": "https://github.com/whatwg/html/pull/244"
+        },
+        "389ff554ae955a2deec959284623f21101d79f28": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-18T08:53:59Z",
+          "oid": "389ff554ae955a2deec959284623f21101d79f28",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T08:54:00Z",
+          "prNumber": 13473,
+          "prUrl": "https://github.com/whatwg/html/pull/13473"
         },
         "38a16283771de1915f4f2c02c06dec3adae717cb": {
           "authorEmail": "ian@hixie.ch",
@@ -116258,6 +116700,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "3db916df063fb4dc7674545baa8fd1a2c1a43eed": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T12:35:37Z",
+          "oid": "3db916df063fb4dc7674545baa8fd1a2c1a43eed",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T12:35:38Z",
+          "prNumber": 13459,
+          "prUrl": "https://github.com/whatwg/html/pull/13459"
         },
         "3dc763829ca1598427b588cf08830c1e2af5a05c": {
           "authorEmail": "annevk@annevk.nl",
@@ -127504,6 +127959,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "4ee2a4949667b38bf85fa3a867bcc3b462b40ab2": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T12:36:38Z",
+          "oid": "4ee2a4949667b38bf85fa3a867bcc3b462b40ab2",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T12:36:38Z",
+          "prNumber": 13458,
+          "prUrl": "https://github.com/whatwg/html/pull/13458"
+        },
         "4ee3fcfd489021c9dd281e8fde113734f9fc613c": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -133106,6 +133574,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "57226c5c7d12635fc89a2f9df72dea92ca13dae3": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-15T15:41:36Z",
+          "oid": "57226c5c7d12635fc89a2f9df72dea92ca13dae3",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T15:41:37Z",
+          "prNumber": 13436,
+          "prUrl": "https://github.com/whatwg/html/pull/13436"
         },
         "57265d9f5e48da1437f1f44b898d8f246486eb08": {
           "authorEmail": "ian@hixie.ch",
@@ -146900,6 +147381,19 @@
           "prNumber": 1964,
           "prUrl": "https://github.com/whatwg/html/pull/1964"
         },
+        "6bfd5909f448bff88cfbf6d7d7d78af59d819b89": {
+          "authorEmail": "shannon.ml.booth@gmail.com",
+          "authorLogin": "shannonbooth",
+          "authorName": "Shannon Booth",
+          "committedDate": "2026-12-18T13:02:51Z",
+          "oid": "6bfd5909f448bff88cfbf6d7d7d78af59d819b89",
+          "prAuthorLogin": "shannonbooth",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T13:02:52Z",
+          "prNumber": 13204,
+          "prUrl": "https://github.com/whatwg/html/pull/13204"
+        },
         "6c06fc1a7d083e55c9cecce755001677291367ed": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -150448,6 +150942,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "7113390b71af9f3ceeda46fe47a0beaff3ad61bb": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T14:53:14Z",
+          "oid": "7113390b71af9f3ceeda46fe47a0beaff3ad61bb",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T14:53:15Z",
+          "prNumber": 13460,
+          "prUrl": "https://github.com/whatwg/html/pull/13460"
         },
         "71194a523d50f9779fce7e1c0f32a958135caa8b": {
           "authorEmail": "ian@hixie.ch",
@@ -166530,6 +167037,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "8942f49f10e30c3db4f0bfb1b77c50079754da2f": {
+          "authorEmail": "jens@meiert.com",
+          "authorLogin": "j9t",
+          "authorName": "Jens Oliver Meiert",
+          "committedDate": "2026-12-15T13:35:37Z",
+          "oid": "8942f49f10e30c3db4f0bfb1b77c50079754da2f",
+          "prAuthorLogin": "j9t",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T13:35:38Z",
+          "prNumber": 13412,
+          "prUrl": "https://github.com/whatwg/html/pull/13412"
+        },
         "8945761d066e73e68bcb1c1c0887b7643bf1e9da": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -166802,6 +167322,19 @@
           "prMergedAt": "2019-10-16T07:36:53Z",
           "prNumber": 4410,
           "prUrl": "https://github.com/whatwg/html/pull/4410"
+        },
+        "89b897e1b0926ea3273973530ab01a86f7a615fd": {
+          "authorEmail": "jmdyck@ibiblio.org",
+          "authorLogin": "jmdyck",
+          "authorName": "jmdyck",
+          "committedDate": "2026-12-18T12:30:28Z",
+          "oid": "89b897e1b0926ea3273973530ab01a86f7a615fd",
+          "prAuthorLogin": "jmdyck",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T12:30:29Z",
+          "prNumber": 13470,
+          "prUrl": "https://github.com/whatwg/html/pull/13470"
         },
         "89bcd9dbca59e6f2486ba3cf6658957f9c1459e1": {
           "authorEmail": "ian@hixie.ch",
@@ -172717,6 +173250,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "920436a4dc9e9a86691d7016ea042b97320e105c": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T14:53:48Z",
+          "oid": "920436a4dc9e9a86691d7016ea042b97320e105c",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T14:53:49Z",
+          "prNumber": 13457,
+          "prUrl": "https://github.com/whatwg/html/pull/13457"
         },
         "92091d5b28426b45c08bb0ada55e3594bed9ffad": {
           "authorEmail": "ian@hixie.ch",
@@ -183196,6 +183742,19 @@
           "prNumber": 6603,
           "prUrl": "https://github.com/whatwg/html/pull/6603"
         },
+        "a1476ddbbc67f1aab643300833a1d7c2ba9068d6": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:47:14Z",
+          "oid": "a1476ddbbc67f1aab643300833a1d7c2ba9068d6",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:47:15Z",
+          "prNumber": 13485,
+          "prUrl": "https://github.com/whatwg/html/pull/13485"
+        },
         "a14ca08fae3b2d2feec88544dd24b2b3db21ae16": {
           "authorEmail": "caseyleask@gmail.com",
           "authorLogin": "caseyleask",
@@ -184001,6 +184560,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "a27ed4439afb15a2dbeaa9207c349dc43a7a20c3": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-15T15:42:29Z",
+          "oid": "a27ed4439afb15a2dbeaa9207c349dc43a7a20c3",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T15:42:29Z",
+          "prNumber": 13432,
+          "prUrl": "https://github.com/whatwg/html/pull/13432"
         },
         "a288ff9cfab27da90bc661530dd4abe1c7152a13": {
           "authorEmail": "annevk@annevk.nl",
@@ -188512,6 +189084,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "a9c39e259f2a70e7b2bff48905d33b05040ad612": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T12:37:24Z",
+          "oid": "a9c39e259f2a70e7b2bff48905d33b05040ad612",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T12:37:25Z",
+          "prNumber": 13451,
+          "prUrl": "https://github.com/whatwg/html/pull/13451"
         },
         "a9c3f0fb88c466ec6f0bd051b7923634ca725423": {
           "authorEmail": "ian@hixie.ch",
@@ -194909,6 +195494,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "b46280fa84c6ff504e53045a78c76d5b7e9f49c1": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T12:35:09Z",
+          "oid": "b46280fa84c6ff504e53045a78c76d5b7e9f49c1",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T12:35:09Z",
+          "prNumber": 13450,
+          "prUrl": "https://github.com/whatwg/html/pull/13450"
+        },
         "b46656b008a0a7811e215f692561456d69eb82b2": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -198249,6 +198847,19 @@
           "prMergedAt": "2022-10-20T01:10:44Z",
           "prNumber": 8406,
           "prUrl": "https://github.com/whatwg/html/pull/8406"
+        },
+        "b9ade3f3f5c0b5b9ba75aa07fa2ef4502d0fa2aa": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-15T13:36:59Z",
+          "oid": "b9ade3f3f5c0b5b9ba75aa07fa2ef4502d0fa2aa",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T13:37:00Z",
+          "prNumber": 13140,
+          "prUrl": "https://github.com/whatwg/html/pull/13140"
         },
         "b9af6eca9b17a718d10304dade5b6ebc83ce2990": {
           "authorEmail": "ian@hixie.ch",
@@ -206336,6 +206947,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "c63b85aebc07533acc56f7d199bfaf997a0d4e93": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T14:54:16Z",
+          "oid": "c63b85aebc07533acc56f7d199bfaf997a0d4e93",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T14:54:17Z",
+          "prNumber": 13456,
+          "prUrl": "https://github.com/whatwg/html/pull/13456"
+        },
         "c63f7122e7d0b9c6a4f065b6f24daadc21b7751a": {
           "authorEmail": "mike@w3.org",
           "authorLogin": "sideshowbarker",
@@ -207635,6 +208259,19 @@
           "prMergedAt": "2015-11-16T08:01:40Z",
           "prNumber": 338,
           "prUrl": "https://github.com/whatwg/html/pull/338"
+        },
+        "c85617d1f57543f763f40bfb86f8c72af82b65e5": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-15T13:35:26Z",
+          "oid": "c85617d1f57543f763f40bfb86f8c72af82b65e5",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T13:35:26Z",
+          "prNumber": 13137,
+          "prUrl": "https://github.com/whatwg/html/pull/13137"
         },
         "c859d704eb6f49b4d45d041df805dae17255a2f6": {
           "authorEmail": "ian@hixie.ch",
@@ -212380,6 +213017,19 @@
           "prMergedAt": "2024-08-21T13:31:00Z",
           "prNumber": 10572,
           "prUrl": "https://github.com/whatwg/html/pull/10572"
+        },
+        "cf55ce6ffbd8d38854bc123bab3bc7bac4a17b4c": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T12:37:52Z",
+          "oid": "cf55ce6ffbd8d38854bc123bab3bc7bac4a17b4c",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T12:37:52Z",
+          "prNumber": 13452,
+          "prUrl": "https://github.com/whatwg/html/pull/13452"
         },
         "cf56e67af1a7b6b57b1bf2b768597e2797622f57": {
           "authorEmail": "ian@hixie.ch",
@@ -219401,6 +220051,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "da2035843288f2058aadf19d7b9bba80e7bc2502": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-18T15:46:32Z",
+          "oid": "da2035843288f2058aadf19d7b9bba80e7bc2502",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T15:46:33Z",
+          "prNumber": 13475,
+          "prUrl": "https://github.com/whatwg/html/pull/13475"
+        },
         "da217ac17cb6a444b168851c6aef21720c243084": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -221910,6 +222573,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "de27c580111c3518d54dbd89d2edb928b84b6898": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T09:35:51Z",
+          "oid": "de27c580111c3518d54dbd89d2edb928b84b6898",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T09:35:52Z",
+          "prNumber": 13455,
+          "prUrl": "https://github.com/whatwg/html/pull/13455"
+        },
         "de2b5d8fe2b59def0c1700c454b44261253d3847": {
           "authorEmail": "ian@hixie.ch",
           "authorLogin": "hixie",
@@ -224041,6 +224717,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "e0fe829bb3a6996d6243aa5ed899635575dcb4b6": {
+          "authorEmail": "lwarlow@igalia.com",
+          "authorLogin": "lukewarlow",
+          "authorName": "Luke Warlow",
+          "committedDate": "2026-12-15T16:39:34Z",
+          "oid": "e0fe829bb3a6996d6243aa5ed899635575dcb4b6",
+          "prAuthorLogin": "lukewarlow",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T16:39:35Z",
+          "prNumber": 13446,
+          "prUrl": "https://github.com/whatwg/html/pull/13446"
         },
         "e1089b0db488ad80644a02fc0f17565753e16d72": {
           "authorEmail": "ian@hixie.ch",
@@ -227876,6 +228565,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "e754d578d40a7025fa13f6c093d896396c6549e5": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-15T15:44:36Z",
+          "oid": "e754d578d40a7025fa13f6c093d896396c6549e5",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-15T15:44:37Z",
+          "prNumber": 13434,
+          "prUrl": "https://github.com/whatwg/html/pull/13434"
         },
         "e759eaece06fadc527680899111f40765a194058": {
           "authorEmail": "ian@hixie.ch",
@@ -231959,6 +232661,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "eddeccca3952f9dcc84e959354de806564240f7f": {
+          "authorEmail": "noamr@users.noreply.github.com",
+          "authorLogin": "noamr",
+          "authorName": "Noam Rosenthal",
+          "committedDate": "2026-12-21T11:37:02Z",
+          "oid": "eddeccca3952f9dcc84e959354de806564240f7f",
+          "prAuthorLogin": "noamr",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T11:37:02Z",
+          "prNumber": 13217,
+          "prUrl": "https://github.com/whatwg/html/pull/13217"
+        },
         "eddf2498d5e589baed007a9a5250a0a83a41c426": {
           "authorEmail": "philip@foolip.org",
           "authorLogin": "foolip",
@@ -233921,6 +234636,19 @@
           "prMergedAt": "2017-09-21T11:50:30Z",
           "prNumber": 3055,
           "prUrl": "https://github.com/whatwg/html/pull/3055"
+        },
+        "f0fc9b30d340cd3fd6a96cef67910cfb6f3191f3": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-16T09:33:33Z",
+          "oid": "f0fc9b30d340cd3fd6a96cef67910cfb6f3191f3",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-16T09:33:34Z",
+          "prNumber": 13449,
+          "prUrl": "https://github.com/whatwg/html/pull/13449"
         },
         "f101f1e3f6e7b2885ead06d26b1984fc316c20ea": {
           "authorEmail": "dartus.pierremarie@gmail.com",
@@ -243998,9 +244726,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:48:57Z",
+      "fetchedAt": "2026-12-21T11:46:37Z",
       "repo": "whatwg/html",
-      "totalCount": 12881
+      "totalCount": 12910
     },
     "whatwg/infra@main": {
       "branch": "main",
@@ -244928,6 +245656,19 @@
           "prNumber": 5,
           "prUrl": "https://github.com/whatwg/infra/pull/5"
         },
+        "600f9a6d8167115b125447d394a3bb0f9181e864": {
+          "authorEmail": "zcorpan@gmail.com",
+          "authorLogin": "zcorpan",
+          "authorName": "Simon Pieters",
+          "committedDate": "2026-12-18T16:06:07Z",
+          "oid": "600f9a6d8167115b125447d394a3bb0f9181e864",
+          "prAuthorLogin": "zcorpan",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T16:06:08Z",
+          "prNumber": 729,
+          "prUrl": "https://github.com/whatwg/infra/pull/729"
+        },
         "604142d49dfeb898017d1323d6a644d119d82f1d": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -245500,6 +246241,19 @@
           "prNumber": 19,
           "prUrl": "https://github.com/whatwg/infra/pull/19"
         },
+        "97b4ba6546056420de009ff83c3f88b527057f2b": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-17T16:06:22Z",
+          "oid": "97b4ba6546056420de009ff83c3f88b527057f2b",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-17T16:06:23Z",
+          "prNumber": 725,
+          "prUrl": "https://github.com/whatwg/infra/pull/725"
+        },
         "97e08e4137ebec70860c61f47992a40609d0b9fe": {
           "authorEmail": "d@domenic.me",
           "authorLogin": "domenic",
@@ -246006,6 +246760,19 @@
           "prMergedAt": "2017-03-23T11:53:19Z",
           "prNumber": 93,
           "prUrl": "https://github.com/whatwg/infra/pull/93"
+        },
+        "c2d734035beca82816ad108e94051b6b2047c539": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:45:00Z",
+          "oid": "c2d734035beca82816ad108e94051b6b2047c539",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:45:01Z",
+          "prNumber": 731,
+          "prUrl": "https://github.com/whatwg/infra/pull/731"
         },
         "c484a4fe0d7bdc52b0f17ab99e49eaa9e56e3f56": {
           "authorEmail": "annevk@annevk.nl",
@@ -246736,9 +247503,9 @@
           "prUrl": "https://github.com/whatwg/infra/pull/659"
         }
       },
-      "fetchedAt": "2026-12-14T20:49:01Z",
+      "fetchedAt": "2026-12-21T11:46:42Z",
       "repo": "whatwg/infra",
-      "totalCount": 210
+      "totalCount": 213
     },
     "whatwg/mimesniff@main": {
       "branch": "main",
@@ -247237,6 +248004,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "1ad306370bf964dde0a96c101feb520d3f8047e0": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-19T10:37:56Z",
+          "oid": "1ad306370bf964dde0a96c101feb520d3f8047e0",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-19T10:37:57Z",
+          "prNumber": 222,
+          "prUrl": "https://github.com/whatwg/mimesniff/pull/222"
+        },
         "1cbedb2b8da87deb779fdd9774157512c942c364": {
           "authorEmail": "abarth@quadzen",
           "authorLogin": "",
@@ -247691,6 +248471,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "37f1785352a8f981965f7e027ead1193b9ec4b18": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:35:16Z",
+          "oid": "37f1785352a8f981965f7e027ead1193b9ec4b18",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:35:17Z",
+          "prNumber": 224,
+          "prUrl": "https://github.com/whatwg/mimesniff/pull/224"
         },
         "387bcf29a21d7623f28f320935722810681de01c": {
           "authorEmail": "me@gphemsley.org",
@@ -248393,6 +249186,19 @@
           "prMergedAt": "2019-01-23T13:47:23Z",
           "prNumber": 94,
           "prUrl": "https://github.com/whatwg/mimesniff/pull/94"
+        },
+        "5ae6d90c311aa9701e422f39746fab170b4228fc": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-19T10:33:16Z",
+          "oid": "5ae6d90c311aa9701e422f39746fab170b4228fc",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-19T10:33:16Z",
+          "prNumber": 223,
+          "prUrl": "https://github.com/whatwg/mimesniff/pull/223"
         },
         "5b6c7294474265a9bf7ecd619a8ffa8729a91a3c": {
           "authorEmail": "me@gphemsley.org",
@@ -251606,9 +252412,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:03Z",
+      "fetchedAt": "2026-12-21T11:46:46Z",
       "repo": "whatwg/mimesniff",
-      "totalCount": 374
+      "totalCount": 377
     },
     "whatwg/notifications@main": {
       "branch": "main",
@@ -252288,6 +253094,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "421ec46c677785c0ed6846ff4e008a9f60f2a959": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-18T12:01:27Z",
+          "oid": "421ec46c677785c0ed6846ff4e008a9f60f2a959",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T12:01:28Z",
+          "prNumber": 251,
+          "prUrl": "https://github.com/whatwg/notifications/pull/251"
         },
         "434ccaf63410f5fe71e7dd75a69bb9dee953079b": {
           "authorEmail": "annevk@annevk.nl",
@@ -253042,6 +253861,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "7fb0e6e210516a06b98ac2dbbd5b66a573c199f0": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:35:00Z",
+          "oid": "7fb0e6e210516a06b98ac2dbbd5b66a573c199f0",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:35:01Z",
+          "prNumber": 252,
+          "prUrl": "https://github.com/whatwg/notifications/pull/252"
         },
         "8323d18ede1f7cfddd34b4260dd8408b16807ddd": {
           "authorEmail": "annevk@annevk.nl",
@@ -254734,9 +255566,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:05Z",
+      "fetchedAt": "2026-12-21T11:46:49Z",
       "repo": "whatwg/notifications",
-      "totalCount": 240
+      "totalCount": 242
     },
     "whatwg/quirks@main": {
       "branch": "main",
@@ -255260,6 +256092,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "47d8fa414a5eceb715e7e0152df56e2c8d55f0e5": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:48:24Z",
+          "oid": "47d8fa414a5eceb715e7e0152df56e2c8d55f0e5",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:48:25Z",
+          "prNumber": 96,
+          "prUrl": "https://github.com/whatwg/quirks/pull/96"
         },
         "4898aaa97b4106774b47f6c163945d5e94057258": {
           "authorEmail": "zcorpan@gmail.com",
@@ -256809,9 +257654,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:18Z",
+      "fetchedAt": "2026-12-21T11:47:01Z",
       "repo": "whatwg/quirks",
-      "totalCount": 159
+      "totalCount": 160
     },
     "whatwg/serial@main": {
       "branch": "main",
@@ -256893,6 +257738,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "07ba88a411f4f9ad2d48b15d9e0e2d97ca375cdc": {
+          "authorEmail": "dox.jin@gmail.com",
+          "authorLogin": "jindx",
+          "authorName": "\u91d1\u4e1c\u52cb | \u91d1\u6771\u52f3 | \uae40\ub3d9\ud6c8 | Jin Dongxun",
+          "committedDate": "2026-12-17T22:00:04Z",
+          "oid": "07ba88a411f4f9ad2d48b15d9e0e2d97ca375cdc",
+          "prAuthorLogin": "jindx",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-17T22:00:05Z",
+          "prNumber": 245,
+          "prUrl": "https://github.com/whatwg/serial/pull/245"
         },
         "0919e2f61acb3c2fa3c007c60351491cf7c2f1e8": {
           "authorEmail": "marcos@marcosc.com",
@@ -258481,9 +259339,9 @@
           "prUrl": "https://github.com/WICG/serial/pull/225"
         }
       },
-      "fetchedAt": "2026-12-14T20:49:14Z",
+      "fetchedAt": "2026-12-21T11:46:56Z",
       "repo": "whatwg/serial",
-      "totalCount": 128
+      "totalCount": 129
     },
     "whatwg/storage@main": {
       "branch": "main",
@@ -259125,6 +259983,19 @@
           "prNumber": 36,
           "prUrl": "https://github.com/whatwg/storage/pull/36"
         },
+        "61b88f2eed6fc7db9c2d35601a49d024487862d0": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-18T12:02:55Z",
+          "oid": "61b88f2eed6fc7db9c2d35601a49d024487862d0",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T12:02:56Z",
+          "prNumber": 202,
+          "prUrl": "https://github.com/whatwg/storage/pull/202"
+        },
         "61cc1ac55781e75f4d72d44c49bda0ea8ecd8f60": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -259423,6 +260294,19 @@
           "prMergedAt": "2024-01-24T10:38:23Z",
           "prNumber": 171,
           "prUrl": "https://github.com/whatwg/storage/pull/171"
+        },
+        "a3697813368099533bea4057038f1b3cc58076fc": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:34:47Z",
+          "oid": "a3697813368099533bea4057038f1b3cc58076fc",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:34:48Z",
+          "prNumber": 203,
+          "prUrl": "https://github.com/whatwg/storage/pull/203"
         },
         "a3ebecf7fa235627f3b709a3f64c2d48733bdd26": {
           "authorEmail": "philip@foolip.org",
@@ -259906,9 +260790,9 @@
           "prUrl": "https://github.com/whatwg/storage/pull/64"
         }
       },
-      "fetchedAt": "2026-12-14T20:49:22Z",
+      "fetchedAt": "2026-12-21T11:47:07Z",
       "repo": "whatwg/storage",
-      "totalCount": 109
+      "totalCount": 111
     },
     "whatwg/streams@main": {
       "branch": "main",
@@ -262942,6 +263826,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "37460ea61dd979c84e081152f3801d4b5b50d3cc": {
+          "authorEmail": "mattias@buelens.com",
+          "authorLogin": "mattiasbuelens",
+          "authorName": "Mattias Buelens",
+          "committedDate": "2026-12-19T08:05:16Z",
+          "oid": "37460ea61dd979c84e081152f3801d4b5b50d3cc",
+          "prAuthorLogin": "mattiasbuelens",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-19T08:05:17Z",
+          "prNumber": 1404,
+          "prUrl": "https://github.com/whatwg/streams/pull/1404"
+        },
         "37993c1b65477fd1a2b70951f901cda74197c2d7": {
           "authorEmail": "ricea@chromium.org",
           "authorLogin": "ricea",
@@ -264085,6 +264982,19 @@
           "prMergedAt": null,
           "prNumber": null,
           "prUrl": null
+        },
+        "4c573ee2161780cd7b2f8db6c1d739d7e62ecf8d": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:45:37Z",
+          "oid": "4c573ee2161780cd7b2f8db6c1d739d7e62ecf8d",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:45:38Z",
+          "prNumber": 1405,
+          "prUrl": "https://github.com/whatwg/streams/pull/1405"
         },
         "4c5b3329ab0c96f62eefaef2522bef597764c827": {
           "authorEmail": "649348+MattiasBuelens@users.noreply.github.com",
@@ -268765,6 +269675,19 @@
           "prMergedAt": "2019-02-18T17:04:41Z",
           "prNumber": 986,
           "prUrl": "https://github.com/whatwg/streams/pull/986"
+        },
+        "9fd83027e6e1348c19b9f0b7064c4bc1c5fcb111": {
+          "authorEmail": "649348+MattiasBuelens@users.noreply.github.com",
+          "authorLogin": "mattiasbuelens",
+          "authorName": "Mattias Buelens",
+          "committedDate": "2026-12-18T12:24:07Z",
+          "oid": "9fd83027e6e1348c19b9f0b7064c4bc1c5fcb111",
+          "prAuthorLogin": "mattiasbuelens",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T12:24:07Z",
+          "prNumber": 1397,
+          "prUrl": "https://github.com/whatwg/streams/pull/1397"
         },
         "a039ead438fded7b31a6e5da0dcf1a04f9f0717c": {
           "authorEmail": "d@domenic.me",
@@ -273720,9 +274643,9 @@
           "prUrl": "https://github.com/whatwg/streams/pull/710"
         }
       },
-      "fetchedAt": "2026-12-14T20:49:27Z",
+      "fetchedAt": "2026-12-21T11:47:14Z",
       "repo": "whatwg/streams",
-      "totalCount": 1062
+      "totalCount": 1065
     },
     "whatwg/testutils@main": {
       "branch": "main",
@@ -273870,6 +274793,19 @@
           "prNumber": 20,
           "prUrl": "https://github.com/whatwg/testutils/pull/20"
         },
+        "7a6f2de6eb4ad0e8af55d9284d19fc994b94efb4": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:34:29Z",
+          "oid": "7a6f2de6eb4ad0e8af55d9284d19fc994b94efb4",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:34:30Z",
+          "prNumber": 21,
+          "prUrl": "https://github.com/whatwg/testutils/pull/21"
+        },
         "8dcbcc2b127d6a56651e05509b90bb50bdf7562d": {
           "authorEmail": "james@hoppipolla.co.uk",
           "authorLogin": "jgraham",
@@ -273936,9 +274872,9 @@
           "prUrl": "https://github.com/whatwg/testutils/pull/13"
         }
       },
-      "fetchedAt": "2026-12-14T20:49:27Z",
+      "fetchedAt": "2026-12-21T11:47:15Z",
       "repo": "whatwg/testutils",
-      "totalCount": 16
+      "totalCount": 17
     },
     "whatwg/url@main": {
       "branch": "main",
@@ -283278,7 +284214,7 @@
           "prUrl": "https://github.com/whatwg/url/pull/780"
         }
       },
-      "fetchedAt": "2026-12-14T20:49:32Z",
+      "fetchedAt": "2026-12-21T11:47:17Z",
       "repo": "whatwg/url",
       "totalCount": 718
     },
@@ -284038,6 +284974,19 @@
           "prMergedAt": "2021-07-14T20:07:59Z",
           "prNumber": 49,
           "prUrl": "https://github.com/whatwg/urlpattern/pull/49"
+        },
+        "46826721936425cb434c623b21e495a65103aeb5": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:34:10Z",
+          "oid": "46826721936425cb434c623b21e495a65103aeb5",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:34:11Z",
+          "prNumber": 295,
+          "prUrl": "https://github.com/whatwg/urlpattern/pull/295"
         },
         "46c30fda8f98edeeb6aeb252243a9ba67894f4bf": {
           "authorEmail": "sisidovski@users.noreply.github.com",
@@ -286198,9 +287147,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:35Z",
+      "fetchedAt": "2026-12-21T11:47:20Z",
       "repo": "whatwg/urlpattern",
-      "totalCount": 224
+      "totalCount": 225
     },
     "whatwg/usb@main": {
       "branch": "main",
@@ -289976,7 +290925,7 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:16Z",
+      "fetchedAt": "2026-12-21T11:46:58Z",
       "repo": "whatwg/usb",
       "totalCount": 290
     },
@@ -307325,6 +308274,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "beb2ef47be490cdb95dc03de7db31173cdc746e5": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-17T16:07:04Z",
+          "oid": "beb2ef47be490cdb95dc03de7db31173cdc746e5",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-17T16:07:05Z",
+          "prNumber": 1685,
+          "prUrl": "https://github.com/whatwg/webidl/pull/1685"
+        },
         "beda8d3820eea872584e524bed24b14d2848676f": {
           "authorEmail": "Ms2ger@gmail.com",
           "authorLogin": "ms2ger",
@@ -312785,6 +313747,19 @@
           "prNumber": 728,
           "prUrl": "https://github.com/whatwg/webidl/pull/728"
         },
+        "fac975b6f6c86c94723696d68ab12e367d42091b": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:44:42Z",
+          "oid": "fac975b6f6c86c94723696d68ab12e367d42091b",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:44:43Z",
+          "prNumber": 1691,
+          "prUrl": "https://github.com/whatwg/webidl/pull/1691"
+        },
         "fad813abd912f39f00a898181a6f306e38c5413e": {
           "authorEmail": "saschanaz@outlook.com",
           "authorLogin": "saschanaz",
@@ -313319,9 +314294,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:38Z",
+      "fetchedAt": "2026-12-21T11:47:25Z",
       "repo": "whatwg/webidl",
-      "totalCount": 1795
+      "totalCount": 1797
     },
     "whatwg/websockets@main": {
       "branch": "main",
@@ -313429,6 +314404,19 @@
           "prMergedAt": "2022-09-20T06:44:06Z",
           "prNumber": 34,
           "prUrl": "https://github.com/whatwg/websockets/pull/34"
+        },
+        "330adbd18366872b86c0c3850967c24a1643f3ca": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:41:18Z",
+          "oid": "330adbd18366872b86c0c3850967c24a1643f3ca",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:41:20Z",
+          "prNumber": 82,
+          "prUrl": "https://github.com/whatwg/websockets/pull/82"
         },
         "3945f96a661764048fb6252fa075e22f3942ab92": {
           "authorEmail": "reububble@gmail.com",
@@ -313730,9 +314718,9 @@
           "prUrl": "https://github.com/whatwg/websockets/pull/5"
         }
       },
-      "fetchedAt": "2026-12-14T20:48:58Z",
+      "fetchedAt": "2026-12-21T11:46:38Z",
       "repo": "whatwg/websockets",
-      "totalCount": 31
+      "totalCount": 32
     },
     "whatwg/xhr@main": {
       "branch": "main",
@@ -316961,6 +317949,19 @@
           "prNumber": null,
           "prUrl": null
         },
+        "a28834d08fdd210d7e48210066ef5ee2a8ab7e74": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-21T07:33:22Z",
+          "oid": "a28834d08fdd210d7e48210066ef5ee2a8ab7e74",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-21T07:33:23Z",
+          "prNumber": 419,
+          "prUrl": "https://github.com/whatwg/xhr/pull/419"
+        },
         "a2c40a0be1af035c093b07026802d1a327a74091": {
           "authorEmail": "annevk@annevk.nl",
           "authorLogin": "annevk",
@@ -317467,6 +318468,19 @@
           "prMergedAt": "2021-12-01T09:51:37Z",
           "prNumber": 339,
           "prUrl": "https://github.com/whatwg/xhr/pull/339"
+        },
+        "bf0dddc3eee7cbc9e06b01bccbf792f071a321fe": {
+          "authorEmail": "annevk@annevk.nl",
+          "authorLogin": "annevk",
+          "authorName": "Anne van Kesteren",
+          "committedDate": "2026-12-18T11:58:58Z",
+          "oid": "bf0dddc3eee7cbc9e06b01bccbf792f071a321fe",
+          "prAuthorLogin": "annevk",
+          "prAuthorType": "User",
+          "prBaseRefName": "main",
+          "prMergedAt": "2026-12-18T11:58:59Z",
+          "prNumber": 418,
+          "prUrl": "https://github.com/whatwg/xhr/pull/418"
         },
         "c09dba6fbce2ee3e0cbf0b10450ada21e69fcc95": {
           "authorEmail": "annevk@opera.com",
@@ -318886,9 +319900,9 @@
           "prUrl": null
         }
       },
-      "fetchedAt": "2026-12-14T20:49:42Z",
+      "fetchedAt": "2026-12-21T11:47:28Z",
       "repo": "whatwg/xhr",
-      "totalCount": 396
+      "totalCount": 398
     }
   },
   "version": 2
